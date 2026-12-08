@@ -1,0 +1,20 @@
+{
+  "name": "xurls",
+  "package": "xurls",
+  "version": "1.0.0",
+  "title": "مكتبة xurls للغة APL",
+  "description": "مكتبة xurls للغة APL. كلمات عربية للغة APL تلف حزمة xurls.",
+  "entry": "xurls_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xurls"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xurls"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xurls"
+}
